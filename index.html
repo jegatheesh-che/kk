@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+        }
+        .box1{
+            background-color: black;
+            height: 300px;
+            width: 200px;
+            box-shadow: 20px 20px 70px black,-20px -20px -80px rgb(0, 0, 0);
+            margin-top: 10px;
+            display: flex;
+            z-index: 1;
+            align-items: center;
+            justify-content: center;
+            border-radius: 30px;
+        }
+        .bulb{
+          background:linear-gradient(grey,white,white) ;
+          height: 100px;
+          width: 100px;
+          border-radius: 100%; 
+         z-index: 3;
+        }
+        .holder{
+            background-color: brown;
+            height: 50px;
+            width: 50px;
+            position: relative;
+            top: 95px;
+            left: 25px;
+            border-bottom-left-radius: 20px;
+            border-bottom-right-radius: 20px;
+            z-index: 2;
+        }
+        button{
+            padding: 10px;
+            width: 100px;
+            border-radius: 20px;
+            margin-top: 20px;
+
+        }
+    </style>
+</head>
+<body>
+    <div class="box1">
+        <div class="bulb" id="bulb">
+            <div class="holder"></div>
+        </div>
+        
+    </div>
+    <button id="on" onclick="onit()">on</button>
+    <button id="off" onclick="offit()">off</button>
+    <button id="off" onclick="red()">red</button>
+<script>
+    a=document.getElementById("bulb");
+    b=document.getElementById("off");
+    function onit(){
+        a.style.background = "linear-gradient(yellow,white,gold)"
+    }
+    function offit(){
+        a.style.background = "linear-gradient(grey,white,white) "
+    }
+    function red(){
+        a.style.background = "linear-gradient(red,white,red) "
+    }
+</script>
+</body>
+</html>
